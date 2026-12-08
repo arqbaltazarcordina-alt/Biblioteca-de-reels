@@ -86,7 +86,7 @@ Este archivo está listo para ser el `README.md` de un repositorio público:
 3. Deja fuera las tarjetas y los enlaces personales: en público va solo la documentación del proyecto, como este archivo.
 4. Cuando agregues una tanda nueva y cambien los números, actualiza la tabla de colecciones y la fecha del estado actual.
 
-Todavía no hay un enlace público que compartir: el enlace existirá cuando el repositorio se cree y este archivo se suba.
+El repositorio público es https://github.com/arqbaltazarcordina-alt/Biblioteca-de-reels.
 
 ## Próximos pasos
 
